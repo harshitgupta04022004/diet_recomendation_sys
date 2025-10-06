@@ -1,0 +1,27 @@
+food_id,food_name,category,serving_size_g,available
+tea_no_sugar,Tea (no sugar),beverage,150,1
+marie_biscuit,Marie Biscuit,snack,15,1
+veg_sevai,Veg Sevai (vermicelli upma),grain,200,1
+veg_upma,Veg Upma,grain,200,1
+poha,Poha (flattened rice),grain,200,1
+idli,Idli (steamed rice cake),grain,100,1
+veg_oats,Veg Oats,oats,200,1
+egg_white,Egg white,protein,50,1
+salad_mixed,Mixed Salad,vegetable,80,1
+phulka,Phulka (whole wheat roti),grain,40,1
+thepla,Thepla (methi roti),grain,50,1
+veg_curry,Mixed Veg Curry,vegetable,150,1
+dal_lentil,Lentil Dal (cooked),protein,100,1
+green_gram_dal,Green Gram Dal (Moong dal),protein,100,1
+daliya_khichdi,Daliya Khichdi (broken wheat),grain,150,1
+roasted_makhana,Roasted Makhana,snack,20,1
+murmura,Roasted Murmura,snack,20,1
+veg_soup,Vegetable Soup,vegetable,150,1
+apple,Apple,fruit,50,1
+pear,Pear,fruit,50,1
+guava,Guava,fruit,50,1
+pineapple,Pineapple,fruit,50,1
+watermelon,Watermelon,fruit,100,1
+paneer_cubes,Paneer (low-fat),protein,25,1
+curd_lowfat,Curd (low-fat),dairy,75,1
+milk_skimmed,Skimmed Milk,dairy,100,1

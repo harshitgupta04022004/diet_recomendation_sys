@@ -1,0 +1,23 @@
+{
+  "daily_calories_target": 1700,
+  "daily_protein_min_g": 60,
+  "daily_carb_max_g": 180,
+  "max_carbs_per_meal_g": 45,
+  "max_sugar_daily_g": 25,
+  "max_sodium_daily_mg": 2000,
+  "min_fiber_daily_g": 25,
+  "allowed_food_ids": [],
+  "forbidden_food_ids": ["puri","pathura","samosa","pakora","halwa","jam_tart","sweet_potato_chips"],
+  "meal_slots": [
+    {"name": "Breakfast", "time_window": "07:00-08:00"},
+    {"name": "Mid-Morning", "time_window": "10:00-11:00"},
+    {"name": "Lunch", "time_window": "13:00-14:00"},
+    {"name": "Evening", "time_window": "18:30-19:30"}
+  ],
+  "specific_nutrient_targets": {
+    "fiber_g_min": 25,
+    "sodium_mg_max": 2000
+  },
+  "other_rules": "Avoid fried, high-sugar, and high-fat foods. Include dal or protein each major meal."
+}
+

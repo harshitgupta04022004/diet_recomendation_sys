@@ -1,0 +1,28 @@
+{
+  "requested_prompt": "{\n  \"task\": \"Suggest at most 1 swap per meal to increase meal variety for a diabetic patient. Return JSON with keys 'meal_swaps': [{'slot_name':..., 'swap_out': food_id, 'swap_in': food_id, 'grams': number, 'reason': text}], 'notes': ...}.\",\n  \"constraints\": {\n    \"max_carbs_per_meal_g\": 45,\n    \"daily_carb_max_g\": 180,\n    \"max_sugar_daily_g\": 25,\n    \"min_fiber_daily_g\": 25\n  },\n  \"forbidden_food_ids\": [\n    \"samosa\",\n    \"pakora\",\n    \"pathura\",\n    \"jam_tart\",\n    \"halwa\",\n    \"puri\",\n    \"sweet_potato_chips\"\n  ],\n  \"allergies\": [],\n  \"available_food_ids\": [\n    \"tea_no_sugar\",\n    \"marie_biscuit\",\n    \"veg_sevai\",\n    \"veg_upma\",\n    \"poha\",\n    \"idli\",\n    \"veg_oats\",\n    \"egg_white\",\n    \"salad_mixed\",\n    \"phulka\",\n    \"thepla\",\n    \"veg_curry\",\n    \"dal_lentil\",\n    \"green_gram_dal\",\n    \"daliya_khichdi\",\n    \"roasted_makhana\",\n    \"murmura\",\n    \"veg_soup\",\n    \"apple\",\n    \"pear\",\n    \"guava\",\n    \"pineapple\",\n    \"watermelon\",\n    \"paneer_cubes\",\n    \"curd_lowfat\",\n    \"milk_skimmed\"\n  ],\n  \"current_plan\": {\n    \"patient_id\": \"DIA1001\",\n    \"date\": \"2025-10-06\",\n    \"meals\": [\n      {\n        \"slot_name\": \"Breakfast\",\n        \"time_window\": \"07:00-08:00\",\n        \"items\": [\n          {\n            \"food_id\": \"veg_sevai\",\n            \"grams\": 200.0,\n            \"servings\": 1.0,\n            \"nutrients\": {},\n            \"reason\": \"time-based\"\n          },\n          {\n            \"food_id\": \"egg_white\",\n            \"grams\": 50.0,\n            \"servings\": 1.0,\n            \"nutrients\": {},\n            \"reason\": \"time-based\"\n          }\n        ],\n        \"meal_nutrients\": {\n          \"glycemic_load\": 0.0\n        }\n      },\n      {\n        \"slot_name\": \"Mid-Morning\",\n        \"time_window\": \"10:00-11:00\",\n        \"items\": [\n          {\n            \"food_id\": \"salad_mixed\",\n            \"grams\": 120.0,\n            \"servings\": 1.5,\n            \"nutrients\": {},\n            \"reason\": \"time-based\"\n          },\n          {\n            \"food_id\": \"egg_white\",\n            \"grams\": 60.0,\n            \"servings\": 1.2,\n            \"nutrients\": {},\n            \"reason\": \"time-based\"\n          },\n          {\n            \"food_id\": \"veg_sevai\",\n            \"grams\": 50.0,\n            \"servings\": 0.2,\n            \"nutrients\": {},\n            \"reason\": \"time-based\"\n          }\n        ],\n        \"meal_nutrients\": {\n          \"glycemic_load\": 0.0\n        }\n      },\n      {\n        \"slot_name\": \"Lunch\",\n        \"time_window\": \"13:00-14:00\",\n        \"items\": [\n          {\n            \"food_id\": \"salad_mixed\",\n            \"grams\": 80.0,\n            \"servings\": 1.0,\n            \"nutrients\": {},\n            \"reason\": \"time-based\"\n          },\n          {\n            \"food_id\": \"phulka\",\n            \"grams\": 80.0,\n            \"servings\": 2.0,\n            \"nutrients\": {},\n            \"reason\": \"time-based\"\n          },\n          {\n            \"food_id\": \"veg_curry\",\n            \"grams\": 150.0,\n            \"servings\": 1.0,\n            \"nutrients\": {},\n            \"reason\": \"time-based\"\n          },\n          {\n            \"food_id\": \"daliya_khichdi\",\n            \"grams\": 100.0,\n            \"servings\": 0.7,\n            \"nutrients\": {},\n            \"reason\": \"time-based\"\n          },\n          {\n            \"food_id\": \"dal_lentil\",\n            \"grams\": 100.0,\n            \"servings\": 1.0,\n            \"nutrients\": {},\n            \"reason\": \"time-based\"\n          }\n        ],\n        \"meal_nutrients\": {\n          \"glycemic_load\": 0.0\n        }\n      },\n      {\n        \"slot_name\": \"Evening\",\n        \"time_window\": \"18:30-19:30\",\n        \"items\": [\n          {\n            \"food_id\": \"veg_soup\",\n            \"grams\": 150.0,\n            \"servings\": 1.0,\n            \"nutrients\": {},\n            \"reason\": \"time-based\"\n          },\n          {\n            \"food_id\": \"apple\",\n            \"grams\": 50.0,\n            \"servings\": 1.0,\n            \"nutrients\": {},\n            \"reason\": \"time-based\"\n          }\n        ],\n        \"meal_nutrients\": {\n          \"glycemic_load\": 0.0\n        }\n      }\n    ],\n    \"daily_totals\": {\n      \"glycemic_load\": 0.0\n    },\n    \"compliance_score\": 40,\n    \"warnings\": [],\n    \"clinician_notes\": []\n  }\n}",
+  "backend": "local",
+  "model": "DeepSeek-R1-Distill-Qwen-1.5B",
+  "suggestions": [
+    {
+      "slot_name": "Mid-Morning",
+      "swap_out": "egg_white",
+      "swap_in": "green_gram_dal",
+      "grams": 60.0,
+      "reason": "fallback_same_category"
+    }
+  ],
+  "accepted": [
+    {
+      "swap": {
+        "slot_name": "Mid-Morning",
+        "swap_out": "egg_white",
+        "swap_in": "green_gram_dal",
+        "grams": 60.0,
+        "reason": "fallback_same_category"
+      },
+      "slot": "Mid-Morning"
+    }
+  ],
+  "rejected": [],
+  "llm_error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /generate (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x726bfd72d450>: Failed to establish a new connection: [Errno 111] Connection refused'))"
+}

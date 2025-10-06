@@ -1,0 +1,134 @@
+{
+  "patient_id": "DIA1001",
+  "date": "2025-10-06",
+  "meals": [
+    {
+      "slot_name": "Breakfast",
+      "time_window": "07:00-08:00",
+      "items": [
+        {
+          "food_id": "chole",
+          "grams": 560.0,
+          "servings": 3.5,
+          "nutrients": {
+            "calories": 666.4,
+            "carbs_g": 44.8,
+            "sugar_g": 5.6,
+            "protein_g": 38.08,
+            "fat_g": 36.96,
+            "fiber_g": 22.4,
+            "sodium_mg": 84.0,
+            "potassium_mg": 1680.0,
+            "water_g": 336.0,
+            "glycemic_index": 28.0
+          }
+        }
+      ],
+      "meal_nutrients": {
+        "calories": 666.4,
+        "carbs_g": 44.8,
+        "sugar_g": 5.6,
+        "protein_g": 38.08,
+        "fat_g": 36.96,
+        "fiber_g": 22.4,
+        "sodium_mg": 84.0,
+        "potassium_mg": 1680.0,
+        "water_g": 336.0,
+        "glycemic_load": 12.543999999999999
+      }
+    },
+    {
+      "slot_name": "Mid-Morning",
+      "time_window": "10:00-11:00",
+      "items": [],
+      "meal_nutrients": {
+        "glycemic_load": 0.0
+      }
+    },
+    {
+      "slot_name": "Lunch",
+      "time_window": "13:00-14:00",
+      "items": [
+        {
+          "food_id": "chole",
+          "grams": 304.0,
+          "servings": 1.9000000000000001,
+          "nutrients": {
+            "calories": 361.76,
+            "carbs_g": 24.32,
+            "sugar_g": 3.04,
+            "protein_g": 20.671999999999997,
+            "fat_g": 20.064,
+            "fiber_g": 12.16,
+            "sodium_mg": 45.6,
+            "potassium_mg": 912.0,
+            "water_g": 182.4,
+            "glycemic_index": 28.0
+          }
+        }
+      ],
+      "meal_nutrients": {
+        "calories": 361.76,
+        "carbs_g": 24.32,
+        "sugar_g": 3.04,
+        "protein_g": 20.671999999999997,
+        "fat_g": 20.064,
+        "fiber_g": 12.16,
+        "sodium_mg": 45.6,
+        "potassium_mg": 912.0,
+        "water_g": 182.4,
+        "glycemic_load": 6.8096000000000005
+      }
+    },
+    {
+      "slot_name": "Evening",
+      "time_window": "18:30-19:30",
+      "items": [
+        {
+          "food_id": "chole",
+          "grams": 560.0,
+          "servings": 3.5,
+          "nutrients": {
+            "calories": 666.4,
+            "carbs_g": 44.8,
+            "sugar_g": 5.6,
+            "protein_g": 38.08,
+            "fat_g": 36.96,
+            "fiber_g": 22.4,
+            "sodium_mg": 84.0,
+            "potassium_mg": 1680.0,
+            "water_g": 336.0,
+            "glycemic_index": 28.0
+          }
+        }
+      ],
+      "meal_nutrients": {
+        "calories": 666.4,
+        "carbs_g": 44.8,
+        "sugar_g": 5.6,
+        "protein_g": 38.08,
+        "fat_g": 36.96,
+        "fiber_g": 22.4,
+        "sodium_mg": 84.0,
+        "potassium_mg": 1680.0,
+        "water_g": 336.0,
+        "glycemic_load": 12.543999999999999
+      }
+    }
+  ],
+  "daily_totals": {
+    "calories": 1694.56,
+    "carbs_g": 113.92,
+    "sugar_g": 14.24,
+    "protein_g": 96.832,
+    "fat_g": 93.98400000000001,
+    "fiber_g": 56.96,
+    "sodium_mg": 213.6,
+    "potassium_mg": 4272.0,
+    "water_g": 854.4,
+    "glycemic_load": 31.897599999999997
+  },
+  "compliance_score": 100,
+  "warnings": [],
+  "clinician_notes": []
+}

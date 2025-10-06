@@ -1,0 +1,19 @@
+export LOCAL_LLM_URL="http://localhost:8000/generate"
+
+python plan.py \
+  --patient sample_data/patient.json \
+  --foods sample_data/foods.csv \
+  --nutrition sample_data/nutrition.csv \
+  --mode rule \
+  --use_local_llm
+
+
+# normal 
+python plan.py \
+  --patient sample_data/patient.json \
+  --foods sample_data/foods.csv \
+  --nutrition sample_data/nutrition.csv \
+  --mode rule
+
+
+
